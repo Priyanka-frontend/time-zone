@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #000;
+}
+
+.container {
+  width: 100%;
+}
+
+/* ---------- TOP SECTION ---------- */
+
+.top-section {
+  background: #fff;
+  color: #000;
+  padding: 25px;
+}
+
+.top-section h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.top-section h2 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.timezone-card {
+  border: 2px solid #999;
+  padding: 20px;
+  width: 100%;
+  min-height: 260px;
+  font-size: 18px;
+  line-height: 2;
+}
+
+.coord-row {
+  display: flex;
+  gap: 100px;
+}
+
+/* ---------- BOTTOM SECTION ---------- */
+
+.bottom-section {
+  background: #000;
+  color: #fff;
+  padding: 25px;
+}
+
+.bottom-section h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 14px;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+button {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 12px 35px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Result Card */
+
+.dark-card {
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+/* Error Message */
+
+#error {
+  color: red;
+  font-size: 22px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+/* Result Section */
+
+#result-container {
+  margin-top: 25px;
+}
+
+#result-container h2 {
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .top-section h1 {
+    font-size: 32px;
+  }
+
+  .top-section h2,
+  .bottom-section h2 {
+    font-size: 26px;
+  }
+
+  .coord-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
